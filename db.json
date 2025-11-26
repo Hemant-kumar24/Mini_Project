@@ -1,0 +1,39 @@
+{
+  "students": [
+    {
+      "id": "2",
+      "name": "Rohan Mehta",
+      "section": "B",
+      "marks": 72,
+      "grade": "B"
+    },
+    {
+      "id": "3",
+      "name": "Priya Sharma",
+      "section": "A",
+      "marks": 91,
+      "grade": "A+"
+    },
+    {
+      "id": "cdc6",
+      "name": "Akash",
+      "section": "F",
+      "marks": 88,
+      "grade": "A+"
+    },
+    {
+      "id": "10f8",
+      "name": "Hemant Kumar",
+      "section": "F",
+      "marks": 99,
+      "grade": "O"
+    },
+    {
+      "id": "984a",
+      "name": "Bhavtosh",
+      "section": "F",
+      "marks": 99,
+      "grade": "O"
+    }
+  ]
+}

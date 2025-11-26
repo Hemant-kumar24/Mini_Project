@@ -1,0 +1,278 @@
+/* index.css - full theme for Student Result App */
+
+/* Import a nice system font fallback */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root{
+  --bg-start: #6b7bff;
+  --bg-end: #8e4eed;
+  --card-bg: rgba(255,255,255,0.9);
+  --glass: rgba(255,255,255,0.06);
+  --muted: #6b7280;
+  --accent: #2f6ef7;
+  --danger: #e24b4b;
+  --success: #27ae60;
+  --shadow: 0 10px 30px rgba(16,24,40,0.18);
+}
+
+/* Page background */
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+  -webkit-font-smoothing:antialiased;
+  color: #111827;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* Outer container centered like screenshot */
+.app-container {
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* Glass card */
+.app-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.98) 0%, rgba(255,255,255,0.94) 100%);
+  border-radius: 12px;
+  padding: 26px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  position: relative;
+}
+
+/* Header area */
+.app-header {
+  text-align: center;
+  padding: 12px 0 20px;
+  border-bottom: 1px solid rgba(15,23,42,0.04);
+}
+
+.app-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.app-sub {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+  border-bottom: 1px solid rgba(15,23,42,0.04);
+}
+
+.tab {
+  padding: 10px 16px;
+  border-radius: 8px 8px 0 0;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+  background: transparent;
+}
+
+.tab.active {
+  color: var(--accent);
+  background: linear-gradient(90deg, rgba(47,110,247,0.06), rgba(142,78,237,0.03));
+  box-shadow: inset 0 -3px 0 rgba(47,110,247,0.08);
+}
+
+/* Card content area */
+.card-body {
+  padding: 18px 6px 6px;
+}
+
+/* Controls row */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.controls .left h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.controls .right {
+  display: flex;
+  gap: 10px;
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  box-shadow: none;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #3b82f6, #6b7bff);
+  color: #fff;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid rgba(15,23,42,0.06);
+  color: #111827;
+}
+
+.btn-danger {
+  background: linear-gradient(90deg, #ff7b7b, #e24b4b);
+  color: #fff;
+}
+
+/* Table */
+.table-wrap {
+  margin-top: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.table thead {
+  background: rgba(47,110,247,0.06);
+  color: #0f172a;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(15,23,42,0.04);
+}
+
+.table tbody tr:hover {
+  background: rgba(15,23,42,0.02);
+}
+
+/* Empty state */
+.empty-state {
+  padding: 36px;
+  text-align: center;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* Modal (centered) */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2,6,23,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+  padding: 20px;
+}
+
+.modal {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px 18px;
+  box-shadow: 0 16px 50px rgba(2,6,23,0.6);
+}
+
+.modal-header {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.modal-title {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.modal-close {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: var(--muted);
+}
+
+/* Form in modal */
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-group label {
+  font-size: 13px;
+  display:block;
+  margin-bottom:6px;
+  color: #111827;
+  font-weight: 600;
+}
+
+.input, .select, .input[type="date"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(15,23,42,0.08);
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.form-actions {
+  display:flex;
+  justify-content:flex-end;
+  gap:10px;
+  margin-top:8px;
+}
+
+/* small pill buttons for actions in table */
+.action-btn {
+  padding:6px 8px;
+  border-radius:6px;
+  border:none;
+  font-weight:600;
+  font-size:13px;
+  cursor:pointer;
+}
+
+.action-edit {
+  background: rgba(250,204,21,0.12);
+  color: #b45309;
+}
+
+.action-delete {
+  background: rgba(225,74,74,0.08);
+  color: #b91c1c;
+}
+
+/* Responsive */
+@media (max-width: 760px) {
+  .app-card { padding: 16px; }
+  .controls { flex-direction: column; align-items: stretch; gap: 12px; }
+  .table th, .table td { padding: 10px; font-size: 13px; }
+  .modal { max-width: 92%; padding: 14px; }
+}
